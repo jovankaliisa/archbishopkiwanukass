@@ -944,6 +944,36 @@ body.dark #welcome-home .welcome-facts span { color: #aebdc8; }
     margin-bottom: 1.05rem;
   }
 }
+
+/* Welcome section balance + quick navigation links (uses the existing palette). */
+.welcome-quick-links{display:grid;gap:8px;margin-top:26px}
+.welcome-quick-links .wql-title{font:800 10px "Montserrat",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#2d7399;margin-bottom:2px}
+.welcome-quick-links a{display:grid;grid-template-columns:34px minmax(0,1fr) auto;align-items:center;column-gap:14px;padding:13px 16px;background:#fff;border:1px solid #dce5ea;border-left:3px solid #8bd3ec;color:#071b35;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.welcome-quick-links a:hover,.welcome-quick-links a:focus-visible{transform:translateX(4px);border-color:#8bd3ec;border-left-color:var(--gold,#d9b45a);box-shadow:0 12px 26px rgba(7,27,53,.10);outline:none}
+.welcome-quick-links .wql-num{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#071b35;color:#bfe9f7;font-size:10px;font-weight:800}
+.welcome-quick-links .wql-text{min-width:0}
+.welcome-quick-links b{display:block;font-size:14px;line-height:1.3;color:#071b35}
+.welcome-quick-links small{display:block;font-size:11px;line-height:1.5;color:#657481;margin-top:2px}
+.welcome-quick-links .wql-arrow{font-size:18px;color:#1d6388;font-weight:800}
+.welcome-quick-links a.wql-apply{grid-template-columns:minmax(0,1fr) auto;background:var(--gold,#d9b45a);border-color:var(--gold,#d9b45a);border-left-color:var(--navy,#061a31);margin-top:4px}
+.welcome-quick-links a.wql-apply b,.welcome-quick-links a.wql-apply .wql-arrow,.welcome-quick-links a.wql-apply small{color:#061a31}
+.welcome-quick-links a.wql-apply:hover{background:var(--gold-soft,#f0d98c)}
+body.dark .welcome-quick-links a{background:#101e2c;border-color:#263b4c;border-left-color:#8bd3ec}
+body.dark .welcome-quick-links b{color:#edf5f9}
+body.dark .welcome-quick-links small{color:#aebdc8}
+body.dark .welcome-quick-links .wql-num{background:#bfe9f7;color:#061a31}
+body.dark .welcome-quick-links .wql-arrow{color:#bfe9f7}
+body.dark .welcome-quick-links a.wql-apply{background:var(--gold,#d9b45a)}
+@media(min-width:1001px){
+  /* Even two-column layout: equal widths, full container width, both columns centred together. */
+  #welcome-home .welcome-home-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(40px,5vw,72px);align-items:start;width:min(100% - 42px,1180px);margin-inline:auto}
+  #welcome-home .welcome-home-grid>div:first-child,#welcome-home .welcome-home-intro{max-width:none;width:100%}
+  #welcome-home .welcome-home-intro{position:sticky;top:120px}
+  #welcome-home .welcome-home-intro h2{max-width:none}
+  #welcome-home .welcome-home-copy{max-width:none}
+}
+@media(max-width:1000px){.welcome-quick-links{margin-top:22px}}
+@media(max-width:560px){.welcome-quick-links a{padding:12px 12px;column-gap:10px}.welcome-quick-links b{font-size:13px}}
 </style>
 </head>
 <body>
@@ -969,11 +999,11 @@ body.dark #welcome-home .welcome-facts span { color: #aebdc8; }
 </div></details>
 <a href="gallery.html">Gallery</a>
 <a href="contact.html">Contact</a>
-<a class="nav-cta" href="admissions.html">Admissions →</a>
+<a class="nav-cta" href="admissions.html">Apply Now →</a>
 <button aria-label="Toggle dark mode" class="theme" id="theme">☾</button></nav>
 <button aria-label="Open menu" aria-expanded="false" class="menu" id="menu">☰</button>
 </div></header><main>
-<section class="hero" id="home"><div class="hero-media"></div><div class="container hero-content"><div class="eyebrow">Kitovu · Masaka · Uganda</div><h1>Discipline for<br/><em>knowledge</em> &amp; wisdom.</h1><p class="hero-copy">A Catholic-founded learning community on Kitovu Hill, Masaka, committed to producing God-fearing, disciplined and academically sound citizens — with quality education for self-sustainability.</p><div class="actions"><a class="btn primary" href="admissions.html#admissions">Explore admissions →</a><a class="btn ghost" href="about.html#story">Read our story</a></div><div class="hero-meta"><div><span>School</span><b>Archbishop Kiwanuka SS</b></div><div><span>Location</span><b>Kitovu · Masaka</b></div><div><span>Level</span><b>O &amp; A · Day &amp; Boarding</b></div></div></div><div class="scroll">SCROLL TO DISCOVER</div></section>
+<section class="hero" id="home"><div class="hero-media"></div><div class="container hero-content"><div class="eyebrow">Kitovu · Masaka · Uganda</div><h1>Discipline for<br/><em>knowledge</em> &amp; wisdom.</h1><p class="hero-copy">A Catholic-founded learning community on Kitovu Hill, Masaka, committed to producing God-fearing, disciplined and academically sound citizens — with quality education for self-sustainability.</p><div class="actions"><a class="btn primary" href="admissions.html">Apply Now →</a><a class="btn ghost" href="about.html#story">Read our story</a></div><div class="hero-meta"><div><span>School</span><b>Archbishop Kiwanuka SS</b></div><div><span>Location</span><b>Kitovu · Masaka</b></div><div><span>Level</span><b>O &amp; A · Day &amp; Boarding</b></div></div></div><div class="scroll">SCROLL TO DISCOVER</div></section>
 <section class="strip"><div class="container strip-grid"><div class="strip-item"><strong>01</strong><span>Discipline<br/>and character</span></div><div class="strip-item"><strong>02</strong><span>Knowledge<br/>and wisdom</span></div><div class="strip-item"><strong>03</strong><span>Faith<br/>and service</span></div><div class="strip-item"><strong>04</strong><span>Leadership<br/>and opportunity</span></div></div></section>
 <section class="status-bar"><div class="container status-grid"><div class="status-item"><b>O &amp; A Level</b><span>Secondary education</span></div><div class="status-item"><b>U1014</b><span>UNEB centre number</span></div><div class="status-item"><b>Mixed</b><span>Day &amp; boarding</span></div><div class="status-item"><b>German</b><span>Language &amp; wider curriculum</span></div></div></section>
 <section class="home-shortcuts" id="discover"><div class="container">
@@ -987,7 +1017,15 @@ body.dark #welcome-home .welcome-facts span { color: #aebdc8; }
 <a href="admissions.html#admissions"><span class="shortcut-icon" aria-hidden="true">↗</span><b>Admissions</b><small>Take the next step to join Kitovu <span aria-hidden="true">→</span></small></a>
 </div></div></section>
 <section class="welcome-home" id="welcome-home"><div class="container welcome-home-grid">
-<div class="welcome-home-intro"><div class="eyebrow" style="color:#2d7399">A WARM WELCOME</div><h2>Welcome to the <em>Might Arch.</em></h2><p class="welcome-side-note">Feel at Arch — where knowledge, faith, discipline and ambition grow together.</p><p class="welcome-supporting-copy">At Kitovu, we want every learner to feel welcomed, supported and challenged to do their best. Our school experience brings classroom learning together with personal responsibility, friendship, faith and service, helping young people prepare for the next stage of life.</p><div class="welcome-facts" aria-label="School at a glance"><div><strong>S1–S6</strong><span>Senior secondary</span></div><div><strong>O’ &amp; A’ Level</strong><span>Academic pathways</span></div><div><strong>Day &amp; Boarding</strong><span>Options for families</span></div></div></div>
+<div class="welcome-home-intro"><div class="eyebrow" style="color:#2d7399">A WARM WELCOME</div><h2>Welcome to the <em>Might Arch.</em></h2><p class="welcome-side-note">Feel at Arch — where knowledge, faith, discipline and ambition grow together.</p><p class="welcome-supporting-copy">At Kitovu, we want every learner to feel welcomed, supported and challenged to do their best. Our school experience brings classroom learning together with personal responsibility, friendship, faith and service, helping young people prepare for the next stage of life.</p><div class="welcome-facts" aria-label="School at a glance"><div><strong>S1–S6</strong><span>Senior secondary</span></div><div><strong>O’ &amp; A’ Level</strong><span>Academic pathways</span></div><div><strong>Day &amp; Boarding</strong><span>Options for families</span></div></div>
+<nav class="welcome-quick-links" aria-label="Quick navigation">
+<div class="wql-title">Quick navigation</div>
+<a href="about.html#about"><span class="wql-num" aria-hidden="true">01</span><span class="wql-text"><b>Proceed to About the School</b><small>Identity, history, mission and values</small></span><span class="wql-arrow" aria-hidden="true">→</span></a>
+<a href="about.html#academics"><span class="wql-num" aria-hidden="true">02</span><span class="wql-text"><b>Explore Subjects &amp; Academics</b><small>O’ &amp; A’ Level subjects and learning</small></span><span class="wql-arrow" aria-hidden="true">→</span></a>
+<a href="gallery.html"><span class="wql-num" aria-hidden="true">03</span><span class="wql-text"><b>Student Life &amp; Gallery</b><small>Activities, boarding and school photos</small></span><span class="wql-arrow" aria-hidden="true">→</span></a>
+<a href="contact.html"><span class="wql-num" aria-hidden="true">04</span><span class="wql-text"><b>Contact Us</b><small>Visit, call or write to the school</small></span><span class="wql-arrow" aria-hidden="true">→</span></a>
+<a class="wql-apply" href="admissions.html"><span class="wql-text"><b>Apply Now</b><small>Start your admission to Kitovu</small></span><span class="wql-arrow" aria-hidden="true">→</span></a>
+</nav></div>
 <div class="welcome-home-copy">
 <p>Welcome to Archbishop Kiwanuka Secondary School, Kitovu, Masaka — the home of the Might Arch. Rooted in a strong tradition of faith, discipline, knowledge and service, our school is committed to nurturing confident, responsible and academically prepared young people. We believe that education is about more than passing examinations: it is about building character, discovering talents, developing sound judgement and preparing learners to contribute positively to their families, communities and Uganda. At Kitovu, we invite every learner to aim high, work hard and feel at home as part of our school community.</p>
 <p>We welcome learners from <strong>Senior One (S1) to Senior Six (S6)</strong>, supporting their progress through O’ and A’ Level secondary education. Our mixed <strong>day and boarding</strong> arrangements give families options to suit their circumstances. We are committed to providing quality education with <strong>affordable school fees</strong>; parents and guardians are encouraged to contact the school for the current fees structure, admission guidance and available places.</p>
