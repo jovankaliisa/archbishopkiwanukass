@@ -111,7 +111,7 @@ header{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;border
 .ex{display:grid;gap:10px}.ex a{display:flex;align-items:center;gap:14px;padding:16px 18px;transition:transform .3s,border-color .3s}.ex a:hover{transform:translateY(-4px);border-color:var(--gold)}
 .ex .ic:first-child{width:46px;height:46px;padding:11px;border-radius:14px;background:var(--navy);color:var(--gold2)}.ex span{flex:1}.ex b{display:block;font:700 15px var(--sans)}.ex small{color:var(--mut);font-size:12.5px;line-height:1.4;display:block}.ex .ar{width:18px;height:18px;color:var(--link)}
 .ex a.hot{background:var(--gold);border-color:var(--gold)}.ex a.hot b,.ex a.hot small,.ex a.hot .ar{color:var(--navy)}
-@media(min-width:700px){.ex{grid-template-columns:1fr 1fr}}@media(min-width:1050px){.ex{grid-template-columns:repeat(5,1fr)}.ex a{flex-direction:column;align-items:flex-start;padding:24px 20px}.ex .ar{display:none}}
+@media(min-width:700px){.ex{grid-template-columns:1fr 1fr}}@media(min-width:1050px){.ex{grid-template-columns:repeat(4,1fr)}.ex a{flex-direction:column;align-items:flex-start;padding:24px 20px}.ex .ar{display:none}}
 /* contact */
 .ct{display:grid;gap:10px}.ct a,.ct div{display:flex;gap:14px;align-items:center;padding:14px 16px}.ct .ic{color:var(--gold);width:24px;height:24px}.ct small{display:block;font:700 10px var(--sans);letter-spacing:.14em;color:var(--link);text-transform:uppercase}.ct b{font-size:14.5px;word-break:break-word}
 /* footer */
@@ -130,7 +130,13 @@ footer .brand img,footer .logo-fb{width:60px;height:60px}
 .lb{position:fixed;inset:0;z-index:100;background:rgba(2,10,20,.95);display:none;align-items:center;justify-content:center;padding:20px}.lb.open{display:flex}.lb img{max-width:100%;max-height:86vh;border-radius:10px;object-fit:contain}.lb button{position:absolute;top:calc(12px + env(safe-area-inset-top));right:14px;width:48px;height:48px;border:0;background:rgba(255,255,255,.12);color:#fff;border-radius:50%;font-size:26px}
 .js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.js .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
+
+.fees{display:grid;gap:12px}.fee{padding:22px;border-top:4px solid var(--gold)}.fee small{font:800 10px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--link)}.fee b{display:block;font:700 clamp(30px,8vw,38px)/1.1 var(--serif);color:var(--navy);margin:8px 0 4px}body.dark .fee b{color:var(--gold2)}.fee span{font-size:13px;color:var(--mut)}
+.fee.dk{background:linear-gradient(150deg,var(--navy),var(--navy2));border-color:var(--gold);color:#fff}.fee.dk b{color:#fff}.fee.dk small{color:var(--gold2)}.fee.dk span{color:#c5d6df}
+@media(min-width:760px){.fees{grid-template-columns:repeat(3,1fr);gap:16px}}
+.addfee{display:flex;gap:6px 22px;align-items:center;flex-wrap:wrap;padding:18px 22px;border:2px dashed var(--gold);border-radius:var(--r);background:var(--card);margin-top:14px}.addfee small{display:block;font:800 10px var(--sans);letter-spacing:.16em;color:var(--link)}.addfee b{font:700 clamp(26px,7vw,34px) var(--serif);color:var(--navy)}body.dark .addfee b{color:var(--gold2)}.addfee p{flex:1 1 240px;font-size:14px;color:var(--mut)}
 </style>
+<style>.links>a,.links summary{white-space:nowrap}@media(min-width:1000px) and (max-width:1199px){.nav{gap:10px}.links{gap:13px}.links>a,.links summary{font-size:11.5px;gap:5px}.links .cta{padding:0 14px}.brand b{font-size:12.5px;letter-spacing:.04em;white-space:nowrap}.brand small{font-size:8px;white-space:nowrap}.brand img,.logo-fb{width:48px;height:48px}}</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -172,13 +178,16 @@ footer .brand img,footer .logo-fb{width:60px;height:60px}
 <a href="about.html#academics">Subjects &amp; Academics</a>
 <a href="about.html#special-staff">Our Teaching Staff</a>
 <a href="about.html#life">Day &amp; Boarding</a>
-<a href="about.html#life">Student Life &amp; Activities</a>
+<a href="student-life.html">Student Life &amp; Activities</a>
 <a href="gallery.html#gallery">School Gallery</a>
 <a href="about.html#news">News &amp; Stories</a>
 <a href="admissions.html#admissions">Admissions &amp; Joining Kitovu</a>
+<a href="parents.html">Parents &amp; Fees</a>
 <a href="contact.html#contact">Contact the School</a>
 <a href="https://jovankaliisa.github.io/archbishopkiwanukass/" target="_blank" rel="noopener">Website Developer · Jovan Kaliisa ↗</a>
 </div></details>
+<a href="student-life.html">Student Life</a>
+<a href="parents.html">Parents &amp; Fees</a>
 <a href="gallery.html">Gallery</a>
 <a href="contact.html">Contact</a>
 <a class="cta" href="admissions.html">Apply Now →</a>
@@ -227,7 +236,7 @@ footer .brand img,footer .logo-fb{width:60px;height:60px}
 <div class="why">
 <div class="card rv"><svg class="ic"><use href="#i-cross"/></svg><div><h3>Faith-based formation</h3><p>A Catholic-founded identity that encourages respect, integrity and compassion.</p></div></div>
 <div class="card rv"><svg class="ic"><use href="#i-shield"/></svg><div><h3>Discipline &amp; character</h3><p>Discipline is the foundation of knowledge and wisdom, our school motto.</p></div></div>
-<div class="card rv"><svg class="ic"><use href="#i-check"/></svg><div><h3>Affordable quality</h3><p>Quality education with affordable fees. Contact us for the current fees structure.</p></div></div>
+<div class="card rv"><svg class="ic"><use href="#i-check"/></svg><div><h3>Affordable quality</h3><p>Day from UGX 485,000 per term, inclusive of requirements. <a class="tlink" href="parents.html">See all fees</a></p></div></div>
 <div class="card rv"><svg class="ic"><use href="#i-bed"/></svg><div><h3>Day &amp; boarding</h3><p>Arrangements that give families options to suit their circumstances.</p></div></div>
 <div class="card rv"><svg class="ic"><use href="#i-book"/></svg><div><h3>O &amp; A Level pathways</h3><p>Support from S1 to S6 and a registered UNEB centre (U1014).</p></div></div>
 <div class="card rv"><svg class="ic"><use href="#i-users"/></svg><div><h3>Beyond the classroom</h3><p>Co-curricular activities that build teamwork, leadership and creativity.</p></div></div>
@@ -248,7 +257,7 @@ footer .brand img,footer .logo-fb{width:60px;height:60px}
 <div class="card rv"><svg class="ic"><use href="#i-shield"/></svg><div><h3>Discipline</h3><p>Order and respect that create a calm place to learn.</p></div></div>
 <div class="card rv"><svg class="ic"><use href="#i-users"/></svg><div><h3>School community</h3><p>Learners, teachers, parents and alumni working in partnership.</p></div></div>
 <div class="card rv"><svg class="ic"><use href="#i-heart"/></svg><div><h3>Personal development</h3><p>Activities that grow leadership, creativity and service.</p></div></div>
-</div><a class="tlink" href="about.html#life" style="justify-self:start">Student life &amp; activities →</a></div></div></div></section>
+</div><a class="tlink" href="student-life.html" style="justify-self:start">Student life: ICT, sports &amp; more →</a></div></div></div></section>
 
 <section class="sec vals" id="values"><div class="wrap"><div class="head c rv"><div class="eye">Our school values</div><h2>What we stand for</h2></div>
 <div class="vg">
@@ -270,12 +279,14 @@ footer .brand img,footer .logo-fb{width:60px;height:60px}
 <button class="g6" data-img="campus" aria-label="Open photo: grounds"><div class="ph" style="--z:260% auto;--p:25% 90%"></div><span>School grounds</span></button>
 </div><div class="row"><a class="btn gold" href="gallery.html">View full gallery <svg class="ic"><use href="#i-arrow"/></svg></a></div></div></section>
 
+<section class="sec alt" id="fees"><div class="wrap"><div class="head c rv"><div class="eye">School fees</div><h2>Clear, published fees</h2><p class="lead">Fees per term, inclusive of requirements.</p></div><div class="fees"><article class="card fee rv"><small>O-Level · Boarding</small><b>UGX 879,500</b><span>per term · inclusive of requirements</span></article><article class="card fee rv"><small>O-Level · Day</small><b>UGX 485,000</b><span>per term · inclusive of requirements</span></article><article class="card fee dk rv"><small>A-Level</small><b>UGX 899,500</b><span>per term · inclusive of requirements</span></article></div><div class="addfee rv"><div><small>ADDITIONAL FEE</small><b>UGX 10,000</b></div><p>Online application / registration fee, paid once when you apply online.</p></div><div class="row" style="justify-content:center"><a class="btn gold" href="parents.html">Fees &amp; admissions info <svg class="ic"><use href="#i-arrow"/></svg></a><a class="btn line" href="AKSS-School-Fees.pdf" download>Download fees (PDF)</a></div></div></section>
+
 <section class="sec adm" id="admissions"><div class="wrap two">
 <div class="rv"><div class="eye">Admissions</div><h2>Join the Might Arch</h2><p class="lead">We welcome learners from Senior One to Senior Six. Parents and guardians can begin the application online in a few simple steps.</p>
 <div class="row"><a class="btn gold" href="admissions.html">Apply Now <svg class="ic"><use href="#i-arrow"/></svg></a><a class="btn line" href="tel:+256414286571"><svg class="ic"><use href="#i-phone"/></svg>Call the school</a></div></div>
 <div class="steps rv">
-<div class="st"><b>Enquire</b>Contact the school for the current fees structure and available places.</div>
-<div class="st"><b>Apply online</b>Complete the multi-step form with learner and guardian details.</div>
+<div class="st"><b>Check the fees</b>See the fees for your learner’s section on the <a href="parents.html"><u>Parents &amp; Fees</u></a> page.</div>
+<div class="st"><b>Apply online</b>Complete the form with learner, parent and guardian details, and pay the UGX 10,000 online application fee.</div>
 <div class="st"><b>Upload documents</b>Add supporting documents and proof of payment, then accept the declaration.</div>
 <div class="st"><b>Hear from us</b>The school confirms by email or phone.</div>
 </div></div></section>
@@ -287,6 +298,8 @@ footer .brand img,footer .logo-fb{width:60px;height:60px}
 <div class="ex">
 <a class="card rv" href="about.html#about"><svg class="ic"><use href="#i-home"/></svg><span><b>About</b><small>Identity, history and values</small></span><svg class="ic ar"><use href="#i-arrow"/></svg></a>
 <a class="card rv" href="about.html#academics"><svg class="ic"><use href="#i-book"/></svg><span><b>Academics</b><small>O &amp; A Level subjects</small></span><svg class="ic ar"><use href="#i-arrow"/></svg></a>
+<a class="card rv" href="student-life.html"><svg class="ic"><use href="#i-users"/></svg><span><b>Student Life</b><small>ICT, sports, meals and boarding</small></span><svg class="ic ar"><use href="#i-arrow"/></svg></a>
+<a class="card rv" href="parents.html"><svg class="ic"><use href="#i-check"/></svg><span><b>Parents &amp; Fees</b><small>Fees, downloads and FAQs</small></span><svg class="ic ar"><use href="#i-arrow"/></svg></a>
 <a class="card rv" href="gallery.html"><svg class="ic"><use href="#i-image"/></svg><span><b>Gallery</b><small>Photos of school life</small></span><svg class="ic ar"><use href="#i-arrow"/></svg></a>
 <a class="card hot rv" href="admissions.html"><svg class="ic"><use href="#i-apply"/></svg><span><b>Admissions</b><small>Apply to join Kitovu</small></span><svg class="ic ar"><use href="#i-arrow"/></svg></a>
 <a class="card rv" href="contact.html"><svg class="ic"><use href="#i-phone"/></svg><span><b>Contact</b><small>Visit, call or write</small></span><svg class="ic ar"><use href="#i-arrow"/></svg></a>
@@ -305,8 +318,8 @@ footer .brand img,footer .logo-fb{width:60px;height:60px}
 <footer><div class="wrap">
 <div class="fg">
 <div><a class="brand" href="index.html"><img class="crest-img" alt="School crest" width="60" height="60" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrgQ3aD0cmac5GNjp4OmelLfZL9maLjtnXD7s8qa6HOg&amp;s=10"/><span><b>ARCHBISHOP KIWANUKA</b><small>SECONDARY SCHOOL · KITOVU · MASAKA</small></span></a><p>To produce God-fearing, disciplined, and academically sound citizens, and to provide quality education for self-sustainability.</p></div>
-<div><h4>Explore</h4><a href="about.html#about">About the school</a><a href="about.html#school-history">History of the school</a><a href="about.html#welcome">Mission &amp; vision</a><a href="about.html#story">Our history and namesake</a><a href="about.html#academics">Subjects offered</a><a href="about.html#special-staff">Special staff</a><a href="about.html#life">Student life</a><a href="gallery.html#gallery">Photo collection</a></div>
-<div><h4>School</h4><a href="admissions.html#admissions">Admissions</a><a href="about.html#news">News &amp; stories</a><a href="contact.html#contact">Contact</a><a href="https://masakadiocese.org/educational-institutions/" rel="noopener" target="_blank">Masaka Diocese ↗</a></div>
+<div><h4>Explore</h4><a href="about.html#about">About the school</a><a href="about.html#school-history">History of the school</a><a href="about.html#welcome">Mission &amp; vision</a><a href="about.html#story">Our history and namesake</a><a href="about.html#academics">Subjects offered</a><a href="about.html#special-staff">Special staff</a><a href="student-life.html">Student life</a><a href="gallery.html#gallery">Photo collection</a></div>
+<div><h4>School</h4><a href="admissions.html#admissions">Admissions</a><a href="parents.html">Parents &amp; fees</a><a href="AKSS-School-Fees.pdf" download>Download fees (PDF)</a><a href="about.html#news">News &amp; stories</a><a href="contact.html#contact">Contact</a><a href="https://masakadiocese.org/educational-institutions/" rel="noopener" target="_blank">Masaka Diocese ↗</a></div>
 <div><h4>Contact</h4><a href="https://www.google.com/maps/search/?api=1&amp;query=Archbishop+Kiwanuka+Secondary+School+Kitovu+Masaka" target="_blank" rel="noopener">Kitovu Hill, Masaka City</a><a href="#contact">P.O. Box 487, Masaka</a><a href="tel:+256414286571">+256 414 286 571</a><a href="tel:+256751061133">+256 751 061 133</a><a href="tel:+256774215594">+256 774 215 594</a><a href="mailto:archbishopkiwanuka@gmail.com">archbishopkiwanuka@gmail.com</a></div>
 </div>
 <div class="cr"><div>Student initiative · Website design &amp; development<br/><b>Designed and developed by Jovan Kaliisa</b><br/>Building digital experiences with AccessUG</div><a class="btn gold" href="https://jovankaliisa.github.io/AccessUg/" rel="noopener" target="_blank">Visit AccessUG ↗</a></div>
